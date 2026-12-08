@@ -1,10 +1,11 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="zh-Hant-TW">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#fffaf0">
-<meta name="description" content="FunnyFace 小基地的幼兒活動。平日有幼兒體操和水果髒髒課，假日有五感體驗、全英故事與手作。">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#fffaf0" name="theme-color"/>
+<meta content="FunnyFace 小基地的幼兒活動。平日有幼兒體操和水果髒髒課，假日有五感體驗、全英故事與手作。" name="description"/>
 <title>幼兒活動｜FunnyFace 小基地</title>
 <style>
 :root {
@@ -145,164 +146,112 @@ footer { background: #f4e9d0; }
 .story-extra summary { cursor:pointer; font-weight:750; color:#385536; }
 .story-extra details p { margin-top:.6rem; }
 @media(max-width:730px){ .teacher-grid {grid-template-columns:1fr;} .teacher-grid img {max-width:340px; margin:auto;} }
-</style>
+
+.footer-grid{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:2rem;padding:1rem 0}.footer-grid h3{font-size:1.1rem;margin-bottom:.6rem}.footer-grid a{display:block;margin:.35rem 0 .65rem}.footer-logo{width:220px;border-radius:12px}.footer-bottom{text-align:center;border-top:1px solid #d8c9ac;padding-top:1rem;font-size:.9rem}.footer-grid strong{display:inline-block;margin-top:.4rem}.story-heading{padding:2rem 0 1rem}.story-heading h1{font-size:clamp(2rem,4vw,3.5rem)}@media(max-width:730px){.footer-grid{grid-template-columns:1fr;gap:1.2rem}}</style>
 </head>
 <body id="top">
 <header>
-  <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="FunnyFace 小基地，回到頁首"><img src="images/funnyface-logo.webp" width="888" height="289" alt="FunnyFace 小基地"></a>
-    <nav aria-label="活動導覽">
-      <a href="#weekday">平日系列</a>
-      <a href="#weekend">假日活動</a>
-      <a href="../holiday/">首頁</a>
-    </nav>
-  </div>
+<div class="wrap nav">
+<a aria-label="FunnyFace 小基地，回到頁首" class="brand" href="#top"><img alt="FunnyFace 小基地" height="289" src="images/funnyface-logo.webp" width="888"/></a>
+<nav aria-label="活動導覽">
+<a href="#weekday">平日系列</a>
+<a href="#weekend">假日活動</a>
+<a href="../holiday/">首頁</a>
+</nav>
+</div>
 </header>
 <main>
-  <section class="hero" aria-labelledby="title">
-    <img class="hero-image" src="images/toddler-play-header.webp" width="1920" height="808" fetchpriority="high"
-      alt="陽光灑進遊戲室，孩子在軟墊上爬行，也和大人一起用小手捏水果">
-    <div class="hero-layout">
-      <h1 id="title">幼兒活動</h1>
-      <p class="lead">平日爬爬跳跳、動手玩。假日一起玩五感、聽故事、做手作。</p>
-      <div class="actions">
-        <a class="button" href="#weekday">平日幼兒系列</a>
-        <a class="button button-light" href="#weekend">假日幼兒活動</a>
-      </div>
-    </div>
-  </section>
-  <div class="wrap">
-    <section class="series" id="weekday" aria-labelledby="weekday-title">
-      <h2 class="section-title" id="weekday-title">平日幼兒系列</h2>
-      <section class="activity" id="gym" aria-labelledby="gym-title">
-        <article class="card">
-          <figure class="card-visual">
-            <img src="images/gymnastics-poster.webp" width="2000" height="1414" alt="小小身體，大能量！貢丸老師幼兒體操活動海報">
-          </figure>
-          <div class="card-body">
-            <h3 id="gym-title">貢丸老師的幼兒體操</h3>
-            <p>貢丸老師帶孩子爬一爬、跳一跳、滾一滾，在遊戲裡練習平衡和手腳協調。孩子想先看看也可以，等準備好了，再照自己的步調試試看。</p>
-            <dl class="schedule">
-              <div><dt>日期</dt><dd><time datetime="2026-12-21">12/21（一）</time>、<time datetime="2026-12-28">12/28（一）</time>各一場<span class="schedule-note">可以選一天參加，也可以兩場都報名。</span></dd></div>
-              <div><dt>時間</dt><dd>兩場皆為上午 11:00～11:50</dd></div>
-              <div><dt>對象</dt><dd>1.5～4 歲的孩子</dd></div>
-              <div><dt>費用</dt><dd>$500／堂</dd></div>
-              <div><dt>開班</dt><dd>3 人開班</dd></div>
-              <div><dt>地點</dt><dd>HappyFace 大基地</dd></div>
-            </dl>
-            <div class="registration">
-              <a class="button" href="https://forms.gle/wfYADgp4PnDDFuRk8">新生｜填寫報名前置表單</a>
-              <a class="button button-line" href="https://lin.ee/Qdzb1mb">舊生｜私訊官方 LINE 小編</a>
-            </div>
-            <p class="contact-hint">舊生私訊時，請跟小編說「幼兒體操」，並告訴我們孩子幾歲，想參加哪一天或兩天都來。</p>
-            <a class="notes-link" href="#participation-notes">查看參加注意事項</a>
-          </div>
-        </article>
-      </section>
-      <section class="activity" id="messy" aria-labelledby="messy-title">
-        <article class="card fruit-card">
-          <div class="card-visual" aria-hidden="true"><div class="fruit"></div></div>
-          <div class="card-body">
-            <h3 id="messy-title">水果髒髒課</h3>
-            <p>水果摸起來滑滑的，還是粗粗的？湊近聞一聞，用小手捏一捏，也可以吃一吃。讓孩子照自己的步調玩，看看水果在手裡會變成什麼樣子。</p>
-            <span class="status">場次與報名資訊將另行公布</span>
-          </div>
-        </article>
-      </section>
-    </section>
-    <section class="series" id="weekend" aria-labelledby="weekend-title">
-      <h2 class="section-title" id="weekend-title">假日幼兒活動</h2>
-      <div class="weekend-grid">
-        <article class="weekend-card">
-          <h3>五感體驗</h3>
-          <p>爸比媽咪陪寶貝一起摸摸、玩玩，探索每一次不一樣的主題。</p>
-          <a class="button" href="../holiday/five-senses/">查看五感場次</a>
-        </article>
-        <article class="weekend-card story-overview">
-          <h3>嘰哩咕嚕說故事</h3>
-          <p>全英繪本《I Am a Bunny》＋自然素材手作</p>
-          <p><time datetime="2027-01-03T10:00:00+08:00">1/3（日）10:00～11:30</time>｜3～6 歲（學齡前）｜$880／人</p>
-          <a class="button" href="#i-am-a-bunny">查看故事場次</a>
-        </article>
-      </div>
-      <article class="card story-card" id="i-am-a-bunny" aria-labelledby="bunny-title">
-        <figure class="card-visual">
-          <img src="images/i-am-a-bunny-poster.webp" width="2000" height="1414" loading="lazy" alt="嘰哩咕嚕說故事《I Am a Bunny》活動海報，畫著小兔子和森林。">
-        </figure>
-        <div class="card-body">
-          <h3 id="bunny-title">嘰哩咕嚕說故事｜《I Am a Bunny》</h3>
-          <p>跟著小兔子讀一本全英繪本，從圖像和互動裡聽聽故事。接著摸摸不同的自然素材，用黏土拼貼、組合，做一個 Bunny 的冬眠樹洞。</p>
-          <dl class="schedule">
-            <div><dt>日期</dt><dd><time datetime="2027-01-03">2027/1/3（日）</time></dd></div>
-            <div><dt>時間</dt><dd>10:00～11:30</dd></div>
-            <div><dt>對象</dt><dd>3～6 歲（學齡前）</dd></div>
-            <div><dt>費用</dt><dd>$880／人</dd></div>
-            <div>
-              <dt>地點</dt>
-              <dd>HappyFace 大基地<br>基隆市暖暖區暖暖街 459 號 1 樓（全家旁邊）<br>
-                <a class="notes-link" href="https://maps.app.goo.gl/R35siV8GngqUf6Eu6" target="_blank" rel="noopener">開啟 Google 地圖</a>
-              </dd>
-            </div>
-          </dl>
-          <div class="registration">
-            <a class="button" href="https://forms.gle/wfYADgp4PnDDFuRk8">新生｜填寫報名前置表單</a>
-            <a class="button button-line" href="https://lin.ee/Qdzb1mb">舊生｜私訊官方 LINE 小編</a>
-          </div>
-          <p class="contact-hint">舊生私訊時，請告訴小編想參加「1/3 嘰哩咕嚕說故事」，並告訴我們孩子幾歲。</p>
-          <a class="notes-link" href="#aria">認識講師</a>　<a class="notes-link" href="#story-faq">常見 Q&amp;A</a>　<a class="notes-link" href="#participation-notes">查看參加注意事項</a>
-        </div>
-      </article>
+<section aria-labelledby="title" class="hero">
+<img alt="陽光灑進遊戲室，孩子在軟墊上爬行，也和大人一起用小手捏水果" class="hero-image" fetchpriority="high" height="808" src="images/toddler-play-header.webp" width="1920"/>
+<div class="hero-layout">
+<h1 id="title">幼兒活動</h1>
+<p class="lead">平日爬爬跳跳、動手玩。假日一起玩五感、聽故事、做手作。</p>
+<div class="actions">
+<a class="button" href="#weekday">平日幼兒系列</a>
+<a class="button button-light" href="#weekend">假日幼兒活動</a>
+</div>
+</div>
+</section>
+<div class="wrap">
+<section aria-labelledby="weekday-title" class="series" id="weekday">
+<h2 class="section-title" id="weekday-title">平日幼兒系列</h2>
+<section aria-labelledby="gym-title" class="activity" id="gym">
+<article class="card">
+<figure class="card-visual">
+<img alt="小小身體，大能量！貢丸老師幼兒體操活動海報" height="1414" src="images/gymnastics-poster.webp" width="2000"/>
+</figure>
+<div class="card-body">
+<h3 id="gym-title">貢丸老師的幼兒體操</h3>
+<p>貢丸老師帶孩子爬一爬、跳一跳、滾一滾，在遊戲裡練習平衡和手腳協調。孩子想先看看也可以，等準備好了，再照自己的步調試試看。</p>
+<dl class="schedule">
+<div><dt>日期</dt><dd><time datetime="2026-12-21">12/21（一）</time>、<time datetime="2026-12-28">12/28（一）</time>各一場<span class="schedule-note">可以選一天參加，也可以兩場都報名。</span></dd></div>
+<div><dt>時間</dt><dd>兩場皆為上午 11:00～11:50</dd></div>
+<div><dt>對象</dt><dd>1.5～4 歲的孩子</dd></div>
+<div><dt>費用</dt><dd>$500／堂</dd></div>
+<div><dt>開班</dt><dd>3 人開班</dd></div>
+<div><dt>地點</dt><dd>HappyFace 大基地</dd></div>
+</dl>
+<div class="registration">
+<a class="button" href="https://forms.gle/wfYADgp4PnDDFuRk8">新生｜填寫報名前置表單</a>
+<a class="button button-line" href="https://lin.ee/Qdzb1mb">舊生｜私訊官方 LINE 小編</a>
+</div>
+<p class="contact-hint">舊生私訊時，請跟小編說「幼兒體操」，並告訴我們孩子幾歲，想參加哪一天或兩天都來。</p>
+<a class="notes-link" href="#participation-notes">查看參加注意事項</a>
+</div>
+</article>
+</section>
+<section aria-labelledby="messy-title" class="activity" id="messy">
+<article class="card fruit-card">
+<div aria-hidden="true" class="card-visual"><div class="fruit"></div></div>
+<div class="card-body">
+<h3 id="messy-title">水果髒髒課</h3>
+<p>水果摸起來滑滑的，還是粗粗的？湊近聞一聞，用小手捏一捏，也可以吃一吃。讓孩子照自己的步調玩，看看水果在手裡會變成什麼樣子。</p>
+<span class="status">場次與報名資訊將另行公布</span>
+</div>
+</article>
+</section>
+</section>
+<section aria-labelledby="weekend-title" class="series" id="weekend">
+<h2 class="section-title" id="weekend-title">假日幼兒活動</h2>
+<div class="weekend-grid">
+<article class="weekend-card">
+<h3>五感體驗</h3>
+<p>爸比媽咪陪寶貝一起摸摸、玩玩，探索每一次不一樣的主題。</p>
+<a class="button" href="./five-senses/">查看五感場次</a>
+</article>
+<article class="weekend-card story-overview">
+<h3>嘰哩咕嚕說故事</h3>
+<p>透過全英繪本、趣味互動與主題手作，陪伴孩子自然地感受語言，讓英文的種子慢慢萌芽。</p>
 
-      <section class="story-extra" id="aria" aria-labelledby="aria-title">
-        <h3 id="aria-title">✨ 講師介紹</h3>
-        <div class="teacher-grid">
-          <img src="images/aria-tsai.webp" width="960" height="1280" loading="lazy" alt="蔡蔡 Aria 老師與自然植物素材">
-          <div><h3>蔡蔡 Aria｜大地母親的孩子</h3>
-          <p>一位大人小孩的英文老師，<br>一位分享愛和生命的生活家，<br>擅長看見不同的人，給予不同的指引。</p>
-          <p>溫柔聆聽與觀察大地媽媽給予的訊息，分享不同的生命看見與覺察。</p>
-          <p>好奇心是內在最大的驅動力，樂於學習和探索生命。真實的生活是生命中最重要的事，帶著一個赤子之心，好好玩、好好吃飯、好好唱歌、好好生活。</p>
-          <h4>關於英語教學經歷</h4>
-          <p>2020 年開始英語教學至今，曾於學校帶領英文課程、英文線上課程、英文家教，擅長英語會話教學，並將語言活用於生活當中。</p>
-          <p>更於 2026 年開始於基隆共學團分享英文繪本課，透過遊戲、歌唱、朗誦、手作，陪伴孩子開心學習。</p>
-          <div class="registration"><a class="button button-light" href="https://www.instagram.com/ariatsai777/" target="_blank" rel="noopener">IG｜Aria Tsai</a><a class="button button-light" href="https://open.spotify.com/show/033h3YGr5pPSb4i3wOrTmo?si=4d90160f0d894a3f" target="_blank" rel="noopener">Podcast｜聽，生命在唱歌</a></div><p>Aria's English Playround</p></div>
-        </div>
-      </section>
-      <section class="story-extra" id="story-faq" aria-labelledby="faq-title">
-        <h3 id="faq-title">🐰 嘰哩咕嚕說故事｜常見 Q&amp;A</h3>
-        <details><summary>Q1：爸比媽咪需要陪同嗎？</summary><p>如果孩子願意獨立參與活動，爸比媽咪就不需要陪同唷！若孩子有陪伴的需求，也可以由其中一位家長在旁陪伴。</p><p>依照老師過往的經驗，年紀較小的孩子可能會在活動剛開始時想找爸比媽咪，但通常在課程進行約 30 分鐘後，慢慢熟悉環境，就能自己投入活動了。爸比媽咪可以依照孩子的個性及當天的適應狀況，彈性決定陪伴的方式。</p></details>
-        <details><summary>Q2：完全沒有英文基礎，也可以參加嗎？孩子不敢開口說英文怎麼辦？</summary><p>當然可以！也不用擔心孩子不敢開口說英文唷！</p><p>在這堂課程裡，老師希望先陪孩子建立一雙「英文的語言耳朵」✨</p><p>就像我們小時候學習中文一樣，不需要急著聽懂每一個字。透過充滿韻律的語言環境，孩子聽著聽著，語言的養分就會悄悄累積，而這顆「英文魔法的種子」，也許就會在某個時刻驚喜發芽！</p><p>不同英文程度的孩子，都能找到屬於自己的吸收與表達方式。</p><p>我們不急著要求孩子開口或流暢地使用英文，更期待孩子能享受這段開心、自在的時光，讓英文的種子慢慢萌芽。🌱</p></details>
-        <details><summary>Q3：需要事先閱讀繪本或準備英文單字嗎？</summary><p>完全不需要！不用預習繪本，也不用事先練習英文單字，帶著愉快的心情與滿滿的好奇心來體驗就可以囉！</p></details>
-        <details><summary>Q4：當天需要攜帶或準備什麼呢？</summary><p>請讓孩子穿著不怕弄髒、方便活動的衣服，建議以褲裝為主。活動中會有黏土及自然素材的手作體驗，讓孩子可以自在地探索、動手創作，不用擔心弄髒衣服唷！</p></details>
-        <p style="margin-top:1rem;font-weight:750;color:#385536">給孩子一雙聽英文的耳朵，給語言一點慢慢發芽的時間。</p>
-      </section>
-    </section>
-    <section class="series notes-panel" id="participation-notes" aria-labelledby="notes-title">
-      <h2 class="section-title" id="notes-title">參加注意事項</h2>
-      <details open>
-        <summary>衣物與隨身用品</summary>
-        <p>幼兒體操建議穿方便伸展、爬跳的衣褲，並帶上孩子的水壺。</p>
-        <p>故事手作會用到黏土與自然素材，建議穿可以弄髒的衣物，可自備擦手毛巾或濕紙巾。</p>
-      </details>
-      <details>
-        <summary>健康與個別需求</summary>
-        <p>如果孩子有過敏、對特定素材較敏感，或有需要老師留意的情況，請在報名前告訴小編。</p>
-      </details>
-      <details>
-        <summary>陪同與報到</summary>
-        <p>各場的家長陪同方式、報到時間與地點，請以小編的活動通知為準。有需要也可以在報名前先詢問。</p>
-      </details>
-      <details>
-        <summary>報名與臨時無法出席</summary>
-        <p>第一次參加基地活動，請先填寫報名前置表單。曾參加過基地活動，可直接私訊官方 LINE。收到小編確認後，再依通知完成報名與繳費。若臨時無法出席，請儘早聯繫小編，後續依各場活動的報名說明辦理。</p>
-      </details>
-    </section>
-  </div>
+<a class="button" href="storytime/">查看故事活動</a>
+</article>
+</div>
+
+
+
+</section>
+<section aria-labelledby="notes-title" class="series notes-panel" id="participation-notes">
+<h2 class="section-title" id="notes-title">參加注意事項</h2>
+<details open="">
+<summary>衣物與隨身用品</summary>
+<p>幼兒體操建議穿方便伸展、爬跳的衣褲，並帶上孩子的水壺。</p>
+
+</details>
+<details>
+<summary>健康與個別需求</summary>
+<p>如果孩子有過敏、對特定素材較敏感，或有需要老師留意的情況，請在報名前告訴小編。</p>
+</details>
+<details>
+<summary>陪同與報到</summary>
+<p>各場的家長陪同方式、報到時間與地點，請以小編的活動通知為準。有需要也可以在報名前先詢問。</p>
+</details>
+<details>
+<summary>報名與臨時無法出席</summary>
+<p>第一次參加基地活動，請先填寫報名前置表單。曾參加過基地活動，可直接私訊官方 LINE。收到小編確認後，再依通知完成報名與繳費。若臨時無法出席，請儘早聯繫小編，後續依各場活動的報名說明辦理。</p>
+</details>
+</section>
+</div>
 </main>
-<footer>
-  <div class="wrap footer-content">
-    <p>FunnyFace 小基地｜基隆暖暖</p>
-    <a href="../holiday/">回小基地首頁</a>
-  </div>
-</footer>
+<footer><div class="wrap footer-content"><div class="footer-grid"><div><a href="https://funnyface202209.github.io/holiday/"><img alt="FunnyFace 小基地" class="footer-logo" src="images/footer-logo.webp"/></a><p>一起學習，一起玩！</p></div><div><h3>追蹤我們</h3><a href="https://www.facebook.com/funnyface202209">Facebook｜FunnyFace 一起學習一起玩</a><a href="https://www.instagram.com/fffunnyffface/">Instagram｜@fffunnyffface</a><a href="https://lin.ee/Qdzb1mb">官方 LINE｜活動諮詢與報名</a></div><div><h3>來基地找我們</h3><strong>FunnyFace 小基地</strong><p>基隆市暖暖區暖暖街379巷45號1樓</p><a href="https://maps.app.goo.gl/n8QSmN32pTAWUgpu7">Google Maps 地圖</a><br/><strong>HappyFace 大基地</strong><p>基隆市暖暖區暖暖街459號1樓</p><a href="https://maps.app.goo.gl/7ipNvNP4sPLbgaU4A">Google Maps 地圖</a></div></div><div class="footer-bottom"><a href="https://funnyface202209.github.io/holiday/">基地首頁</a>　｜　<a href="https://funnyface202209.github.io/toddler-play/">幼兒活動</a><p>© 2026 FunnyFace. All rights reserved.</p></div></div></footer>
 </body>
 </html>
