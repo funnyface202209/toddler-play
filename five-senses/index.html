@@ -36,6 +36,7 @@
 <style>
 footer.ff-footer{position:relative;margin-top:64px;background:#fff2d5;color:#66513c;padding:30px 0 18px;isolation:isolate;font-size:15px;line-height:1.65} .ff-wave{position:absolute;left:0;top:-31px;width:100%;height:32px;display:block;z-index:-1}.ff-inner{max-width:1160px;margin:auto;padding:0 24px}.ff-grid{display:grid;grid-template-columns:.9fr .85fr 1.5fr;gap:32px;align-items:start}.ff-footer h3{font-size:18px;color:#795a39;margin:0 0 14px;font-weight:800}.ff-brand img{width:200px;max-width:100%;border-radius:0;display:block;background:transparent;box-shadow:none;padding:0}.ff-brand p{margin:12px 0 0;font-weight:700;color:#94704b}.ff-brand small{color:#967b61}.ff-social{display:flex;flex-direction:column;align-items:flex-start;gap:9px}.ff-footer a{text-decoration:none!important;color:inherit}.ff-social a{display:flex;align-items:center;gap:9px;padding:7px 13px;border-radius:30px;font-weight:700;font-size:14px;transition:transform .2s}.ff-social a:hover,.ff-map:hover{transform:translateY(-2px)}.ff-social b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:white;font-size:15px}.ff-fb{background:#e2edf9;color:#365d91!important}.ff-ig{background:#f9e0e5;color:#9a536a!important}.ff-line{background:#e0efd9;color:#467347!important}.ff-places{display:grid;gap:10px}.ff-place{background:#fffaf0;border:1px solid #eeddbb;border-radius:18px;padding:12px 15px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start}.ff-place:nth-child(2){background:#f5f8e9;border-color:#e2e8cc}.ff-house{font-size:24px;line-height:1.4}.ff-place strong{font-size:15px;color:#69533e}.ff-place p{font-size:13px;margin:3px 0 7px;line-height:1.5}.ff-map{display:inline-block;background:#f5e3b8;padding:3px 12px;border-radius:20px;font-size:12px;font-weight:700;transition:transform .2s}.ff-place:nth-child(2) .ff-map{background:#e1eacb}.ff-bottom{border-top:1px dashed #dec9a2;margin-top:24px;padding-top:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#967b61}.ff-footer a:focus-visible{outline:2px solid #9b7040;outline-offset:3px}@media(max-width:800px){.ff-grid{grid-template-columns:1fr 1fr;gap:24px}.ff-locations{grid-column:1/-1}.ff-places{grid-template-columns:1fr 1fr}}@media(max-width:520px){.ff-grid,.ff-places{grid-template-columns:1fr}.ff-inner{padding:0 20px}.ff-locations{grid-column:auto}.ff-social{flex-direction:row;flex-wrap:wrap}.ff-brand img{width:170px}.ff-bottom{flex-direction:column}}
 </style>
+<style>@media(min-width:981px){.activity-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}</style>
 </head>
 <body>
   <header class="topbar">
@@ -43,8 +44,7 @@ footer.ff-footer{position:relative;margin-top:64px;background:#fff2d5;color:#665
       <a class="brand" href="#home" data-page="home"><img class="brand-logo" src="funnyface-logo-transparent.png" alt="FunnyFace 小基地"></a>
       <nav class="nav" aria-label="頁面選單">
         <button class="active" data-page="home">五感首頁</button>
-        <button data-page="flower">FLOWER<span class="nav-full-badge">額滿</span></button>
-        <button data-page="january">團團圓圓</button>
+        <button data-page="january">團團圓圓</button><button data-page="february">小星星</button><button data-page="march">3月場</button>
         <button data-scroll="upcoming">近期場次</button>
         <a class="btn yellow" href="https://lin.ee/Qdzb1mb" target="_blank" rel="noopener">找小編</a>
       </nav>
@@ -54,17 +54,16 @@ footer.ff-footer{position:relative;margin-top:64px;background:#fff2d5;color:#665
   <div class="page active" id="home">
     <section class="hero hero-banner-section">
       <img class="hero-banner" src="five-senses-hero.png" alt="FunnyFace 小基地五感體驗｜小小身體，大大感受。">
-      <div class="hero-actions hero-banner-actions"><button class="btn yellow" data-scroll="upcoming">看看近期活動</button><button class="btn light" data-page="flower">查看 FLOWER</button></div>
+      <div class="hero-actions hero-banner-actions"><button class="btn yellow" data-scroll="upcoming">看看近期活動</button><button class="btn light" data-page="january">一起玩團團圓圓</button></div>
     </section>
 
     <main>
       <section class="section wrap" id="upcoming">
-        <div class="section-head"><div><span class="eyebrow">UPCOMING</span><h2>近期五感活動</h2></div><p>每一場都有自己的主題與活動頁；系列共同須知集中放在五感首頁，家長不需要重複找資料。</p></div>
+        <div class="section-head"><div><span class="eyebrow">UPCOMING</span><h2>近期五感活動</h2></div><p>每個月，陪孩子換一種方式認識世界。一起看看，下一次要玩些什麼吧！</p></div>
         <div class="activity-grid">
-          <article class="activity-card"><div class="icon">🌼</div><div class="tags"><span class="tag">12/13（日）</span><span class="tag">2Y～中班</span><span class="tag">親子同堂</span><span class="tag registration-status">已額滿</span></div><h3>FLOWER</h3><p>以花朵為主題，延續每月五感活動的節奏，讓孩子透過媒材、觸感與創作慢慢探索。</p><button class="btn" data-page="flower">查看完整活動</button></article>
-          <article class="activity-card"><div class="icon">🧧</div><div class="tags"><span class="tag">1/10（日）</span><span class="tag">2Y～中班</span><span class="tag">過年主題</span><span class="tag registration-status">登記中｜差 1 人開班</span></div><h3>團團圓圓</h3><p>一月場主題為「團團圓圓」，時間、對象與參加方式和每月五感活動相同；詳細玩法與海報會再補上。</p><button class="btn" data-page="january">查看一月場次</button></article>
-        </div>
-      </section>
+          <article class="activity-card"><div class="icon">🧧</div><div class="tags"><span class="tag">1/10（日）</span><span class="tag">2Y～中班</span><span class="tag">過年主題</span><span class="tag registration-status">登記中｜差 1 人開班</span></div><h3>團團圓圓</h3><p>新的一年，和寶貝一起團團圓圓！從熟悉的過年氣氛出發，用小手感受、用自己的方式玩，留下親子一起探索的回憶。</p><button class="btn" data-page="january">一起玩團團圓圓</button></article>
+        <article class="activity-card"><div class="icon">⭐</div><div class="tags"><span class="tag">2/14（日）</span><span class="tag">早上場 10:30–11:30</span><span class="tag">2Y～中班</span></div><h3>小星星</h3><p>搖一搖，星星在瓶子裡跳舞！和寶貝一起做冷靜瓶，再玩「敲星星」藝術創作，敲出自己的小星空。</p><button class="btn" data-page="february">看看小星星</button></article><article class="activity-card"><div class="icon">🌈</div><div class="tags"><span class="tag">3/14（日）</span><span class="tag">早上場 10:30–11:30</span><span class="tag">2Y～中班</span></div><h3>三月五感體驗</h3><p>三月也一起來玩！先把 3/14 的早晨留給寶貝，和爸比媽咪一起探索、一起感受。這次的主題會再和大家分享唷。</p><button class="btn" data-page="march">看看三月場次</button></article></div>
+      <div class="shared-info"><h3>二月起，想來玩的家庭多一個時段選擇 💛</h3><p>從二月起，早上場 10:30–11:30 額滿後，候補人數達 3 位即加開下午場 14:30–15:30 😊</p></div></section>
 
       <section class="section wrap"><div class="philosophy"><h2>主題開場 × 感官探索 × 藝術創作</h2><p>五感體驗為 2 歲至幼兒園中班設計。孩子可能馬上投入，也可能先站在旁邊看一看；活動會保留觀察、試探與休息的空間，讓每個孩子依照自己的節奏靠近媒材、認識身體，也練習表達喜歡與不喜歡。</p></div></section>
 
@@ -76,36 +75,51 @@ footer.ff-footer{position:relative;margin-top:64px;background:#fff2d5;color:#665
     </main>
   </div>
 
-  <div class="page" id="flower">
-    <main class="wrap">
-      <div class="back"><button class="btn light" data-page="home">← 回五感首頁</button></div>
-      <section class="detail-hero"><span class="eyebrow">五感體驗｜單場活動</span><h1>FLOWER 🌼 <span class="title-full-badge">額滿</span></h1><p class="sub">十二月的五感主題，讓孩子從花朵的顏色、形狀與感受出發，透過媒材、觸感和創作留下自己的 FLOWER。</p><div class="facts"><div class="fact"><span>日期</span><strong>12/13（日）</strong></div><div class="fact"><span>時間</span><strong>10:30–11:30</strong></div><div class="fact"><span>對象</span><strong>2Y～中班</strong></div><div class="fact"><span>費用</span><strong>$580</strong></div></div><p class="registration-status detail-status">報名狀態｜已額滿</p></section>
-      <figure class="activity-poster"><img src="poster-flower.png" alt="五感體驗 FLOWER 活動海報，12 月 13 日 10:30 至 11:30"><figcaption>FLOWER｜活動海報</figcaption></figure>
-      <section class="detail-layout">
-        <article class="card"><h2>本月主題｜FLOWER</h2><p>每月五感活動會更換主題與媒材。FLOWER 場次以花朵為主題，讓孩子用眼睛觀察、用身體感受，再依照自己的方式參與創作。</p><div class="shared-info"><h3>五感活動共同安排</h3><p>單堂 60 分鐘，2 歲至幼兒園中班參加。</p><p>每位孩子僅需一位家長陪同，10:20 後可進場。</p><p>活動會使用顏料或感官媒材，衣物可能弄髒。</p></div></article>
-        <aside class="card side-card"><h2>活動資訊</h2><p><strong>僅需一位家長陪同</strong></p><p>費用包含講師、教材與場地；3 人開班。</p><h3>請準備</h3><ul><li>方便活動、可以弄髒的衣物</li><li>一套替換衣物</li><li>毛巾或濕紙巾</li><li>孩子的水壺</li></ul><div class="venue-box"><strong>📍 HappyFace 大基地</strong><p>暖暖街 459 號 1 樓（全家旁邊）</p><a class="btn light" href="https://maps.app.goo.gl/oyYRuQWsybE1D6WGA" target="_blank" rel="noopener">開啟 Google 地圖</a></div></aside>
-      </section>
-      <section class="accordion-wrap">
-        <article class="accordion-group"><h2>參加注意事項</h2><details open><summary>衣物與清潔準備</summary><div>活動會使用顏料或感官媒材，請穿可以弄髒、方便活動的衣物，並準備替換衣物與毛巾。</div></details><details><summary>健康與特殊需求</summary><div>若孩子有過敏、皮膚狀況、感覺較敏感或其他需要留意的情形，請在報名前主動告知。</div></details><details><summary>報名與退費</summary><div>完成繳費並收到小編確認後才算保留名額。單次活動完成報名後原則上不退費；無法出席可先聯繫小編詢問名額轉讓。</div></details></article>
-        <article class="accordion-group"><h2>常見問題 QA</h2><details open><summary>家長一定要陪同嗎？</summary><div>需要。每位孩子僅需一位家長陪同，共同參與並協助安全。</div></details><details><summary>幾點可以進場？</summary><div>活動時間為 10:30～11:30，10:20 後開放進場。</div></details><details><summary>要怎麼報名？</summary><div>請先透過官方 LINE 告訴小編孩子姓名、年齡與想參加的場次，確認名額後再依通知完成報名與繳費。</div></details></article>
-      </section>
-      <section class="signup-section"><h2>FLOWER｜已額滿</h2><p>謝謝大家的報名，12/13（日）FLOWER 已額滿。歡迎看看一月場次，或透過官方 LINE 詢問。</p><a class="btn" href="https://lin.ee/Qdzb1mb" target="_blank" rel="noopener">聯絡官方 LINE</a></section>
-    </main>
-  </div>
-
   <div class="page" id="january">
     <main class="wrap">
       <div class="back"><button class="btn light" data-page="home">← 回五感首頁</button></div>
-      <section class="detail-hero"><span class="eyebrow">五感體驗｜一月場</span><h1>團團圓圓 🧧</h1><p class="sub"><span class="theme-coming">過年主題</span></p><p class="sub">一月場主題為「團團圓圓」，帶孩子從年節色彩與感官媒材展開探索；詳細玩法與海報確認後會再補上。</p><div class="facts"><div class="fact"><span>日期</span><strong>1/10（日）</strong></div><div class="fact"><span>時間</span><strong>10:30–11:30</strong></div><div class="fact"><span>對象</span><strong>2Y～中班</strong></div><div class="fact"><span>費用</span><strong>$580</strong></div></div><p class="registration-status detail-status">報名狀態｜登記中｜差 1 人開班</p></section>
+      <section class="detail-hero"><span class="eyebrow">五感體驗｜一月場</span><h1>團團圓圓 🧧</h1><p class="sub"><span class="theme-coming">過年主題</span></p><p class="sub">新的一年，和寶貝一起團團圓圓！這次從過年的氣氛出發，陪孩子用小手探索、用身體感受，一起度過一個暖暖的親子早晨。</p><div class="facts"><div class="fact"><span>日期</span><strong>1/10（日）</strong></div><div class="fact"><span>時間</span><strong>10:30–11:30</strong></div><div class="fact"><span>對象</span><strong>2Y～中班</strong></div><div class="fact"><span>費用</span><strong>$580</strong></div></div><p class="registration-status detail-status">報名狀態｜登記中｜差 1 人開班</p></section>
       <section class="detail-layout">
-        <article class="card"><h2>一月主題｜團團圓圓</h2><p>「團團圓圓」將從孩子熟悉的過年氣氛出發，延續五感活動的探索節奏。詳細媒材、玩法與活動介紹確認後會直接補進這一頁。</p><div class="shared-info"><h3>已確認的活動資訊</h3><p>1/10（日）10:30～11:30，10:20 後可進場。</p><p>2 歲至幼兒園中班，每位孩子僅需一位家長陪同。</p><p>地點為 HappyFace 大基地。</p></div></article>
-        <aside class="card side-card"><h2>參加準備</h2><p>五感活動會使用顏料或感官媒材，請先依共同方式準備：</p><ul><li>方便活動、可以弄髒的衣物</li><li>一套替換衣物</li><li>毛巾或濕紙巾</li><li>孩子的水壺</li></ul><div class="venue-box"><strong>📍 HappyFace 大基地</strong><p>暖暖街 459 號 1 樓（全家旁邊）</p><a class="btn light" href="https://maps.app.goo.gl/oyYRuQWsybE1D6WGA" target="_blank" rel="noopener">開啟 Google 地圖</a></div><div class="poster-placeholder"><div><b>🖼️</b><span>團團圓圓｜活動海報</span><br><small>海報完成後會放在這裡。</small></div></div></aside>
+        <article class="card"><h2>這次一起玩什麼？</h2><p>過年，是一家人聚在一起的時刻。這次就讓爸比媽咪陪著寶貝，把「團團圓圓」變成一段可以一起感受、一起玩的時光。</p><div class="feature-list"><div class="feature"><strong>🧧 一起走進過年氣氛</strong><br>從「團團圓圓」的主題開始，和孩子聊聊過年、慢慢進入今天的活動。</div><div class="feature"><strong>👐 跟著小手去探索</strong><br>看看、摸摸、試試看。孩子想先觀察也沒關係，我們陪他準備好，再往前一小步。</div><div class="feature"><strong>💛 留下親子一起玩的回憶</strong><br>跟著孩子的發現一起回應、一起創作，享受這段專心陪伴彼此的時間。</div></div></article>
+        <aside class="card side-card"><h2>活動資訊</h2><p>爸比媽咪一起來！每位孩子由一位家長陪同。</p><p>費用包含講師、教材與場地，3 人就能開班。</p><h3>出發前，幫寶貝準備</h3><ul><li>方便活動、可以弄髒的衣物</li><li>一套替換衣物</li><li>毛巾或濕紙巾</li><li>孩子的水壺</li></ul><div class="venue-box"><strong>📍 HappyFace 大基地</strong><p>暖暖街 459 號 1 樓（全家旁邊）</p><a class="btn light" href="https://maps.app.goo.gl/oyYRuQWsybE1D6WGA" target="_blank" rel="noopener">開啟 Google 地圖</a></div></aside>
       </section>
       <section class="accordion-wrap">
         <article class="accordion-group"><h2>參加注意事項</h2><details open><summary>衣物與清潔準備</summary><div>請穿可以弄髒、方便活動的衣物，並準備替換衣物與毛巾。</div></details><details><summary>健康與特殊需求</summary><div>若孩子有過敏、皮膚狀況、感覺較敏感或其他需要留意的情形，請在報名前主動告知。</div></details><details><summary>報名與退費</summary><div>完成繳費並收到小編確認後才算保留名額。單次活動完成報名後原則上不退費；無法出席可先聯繫小編詢問名額轉讓。</div></details></article>
-        <article class="accordion-group"><h2>常見問題 QA</h2><details open><summary>活動內容什麼時候公布？</summary><div>一月主題「團團圓圓」已確認，詳細玩法與海報完成後會直接更新在本頁，日期與時間不變。</div></details><details><summary>家長一定要陪同嗎？</summary><div>需要。每位孩子僅需一位家長陪同，共同參與並協助安全。</div></details><details><summary>要怎麼報名？</summary><div>請先透過官方 LINE 詢問一月場次，確認名額後再依通知完成報名與繳費。</div></details></article>
+        <article class="accordion-group"><h2>常見問題 QA</h2><details open><summary>孩子怕生，可以先在旁邊看看嗎？</summary><div>可以唷！有的孩子很快就投入，有的孩子喜歡先觀察。爸比媽咪可以陪他看看，等他準備好了，再一起試試。</div></details><details><summary>家長一定要陪同嗎？</summary><div>需要。每位孩子僅需一位家長陪同，共同參與並協助安全。</div></details><details><summary>要怎麼報名？</summary><div>請先透過官方 LINE 詢問一月場次，確認名額後再依通知完成報名與繳費。</div></details></article>
       </section>
-      <section class="signup-section"><h2>登記團團圓圓</h2><p class="registration-status detail-status">登記中｜差 1 人開班</p><p>新生請先填寫報名前置表單；舊生可直接透過官方 LINE 登記。</p><div class="signup-options"><article class="signup-card"><strong>第一次參加｜新生</strong><p>先填寫報名前置表單，完成後等待小編聯繫。</p><a class="btn yellow" href="https://forms.gle/wfYADgp4PnDDFuRk8" target="_blank" rel="noopener">填寫報名前置表單</a></article><article class="signup-card"><strong>已參加過｜舊生</strong><p>直接到官方 LINE 告訴小編要登記「1/10 團團圓圓」。</p><a class="btn" href="https://lin.ee/Qdzb1mb" target="_blank" rel="noopener">官方 LINE 登記</a></article></div></section>
+      <section class="signup-section"><h2>一起來玩團團圓圓 🧧</h2><p class="registration-status detail-status">登記中｜差 1 人開班</p><p>想帶寶貝一起來玩嗎？第一次來的家庭，先填表讓我們認識你們；來過基地的老朋友，直接找官方 LINE 小編登記就好囉！</p><div class="signup-options"><article class="signup-card"><strong>第一次參加｜新生</strong><p>先填寫報名前置表單，小編會再和你聯繫，一起確認參加的安排唷。</p><a class="btn yellow" href="https://forms.gle/wfYADgp4PnDDFuRk8" target="_blank" rel="noopener">填寫報名前置表單</a></article><article class="signup-card"><strong>已參加過｜舊生</strong><p>到官方 LINE 跟小編說「我要登記 1/10 團團圓圓」，我們就會協助後續報名囉！</p><a class="btn" href="https://lin.ee/Qdzb1mb" target="_blank" rel="noopener">官方 LINE 登記</a></article></div></section>
+    </main>
+  </div>
+
+  <div class="page" id="february">
+    <main class="wrap">
+      <div class="back"><button class="btn light" data-page="home">← 回五感首頁</button></div>
+      <section class="detail-hero"><span class="eyebrow">五感體驗｜二月場</span><h1>小星星 ⭐</h1><p class="sub">一閃一閃亮晶晶，星星怎麼跑進瓶子裡了？陪寶貝搖一搖、看一看，再動手敲出一片星空！</p><div class="facts"><div class="fact"><span>日期</span><strong>2/14（日）</strong></div><div class="fact"><span>早上場</span><strong>10:30–11:30</strong></div><div class="fact"><span>對象</span><strong>2Y～中班</strong></div><div class="fact"><span>費用</span><strong>$580</strong></div></div><p class="registration-status detail-status">報名狀態｜早上場｜10:30–11:30</p></section>
+      <section class="detail-layout">
+        <article class="card"><h2>和寶貝一起玩星星 ✨</h2><div class="feature-list"><div class="feature"><strong>🌟 做冷靜瓶</strong><br>和寶貝一起做一瓶小星空。輕輕搖一搖，再停下來，看看哪顆星星最先落到底。</div><div class="feature"><strong>🎨 敲星星（藝術創作）</strong><br>叩、叩、叩！聽聽敲打的聲音，看看星星一顆顆出現。寶貝想把下一顆星星敲在哪裡呢？</div></div><div class="shared-info"><h3>二月起，早上額滿後候補達 3 位就加開下午場</h3><p>從二月起，早上場 10:30–11:30 額滿後，候補人數達 3 位即加開下午場 14:30–15:30 😊</p></div></article>
+        <aside class="card side-card"><h2>活動資訊</h2><p>爸比媽咪一起來！每位孩子由一位家長陪同。</p><p>費用包含講師、教材與場地，3 人就能開班。</p><h3>出發前，幫寶貝準備</h3><ul><li>方便活動、可以弄髒的衣物</li><li>一套替換衣物</li><li>毛巾或濕紙巾</li><li>孩子的水壺</li></ul><div class="venue-box"><strong>📍 HappyFace 大基地</strong><p>暖暖街 459 號 1 樓（全家旁邊）</p><a class="btn light" href="https://maps.app.goo.gl/oyYRuQWsybE1D6WGA" target="_blank" rel="noopener">開啟 Google 地圖</a></div></aside>
+      </section>
+      <section class="accordion-wrap">
+        <article class="accordion-group"><h2>參加注意事項</h2><details open><summary>衣物與清潔準備</summary><div>請穿可以弄髒、方便活動的衣物，並準備替換衣物與毛巾。</div></details><details><summary>健康與特殊需求</summary><div>若孩子有過敏、皮膚狀況、感覺較敏感或其他需要留意的情形，請在報名前主動告知。</div></details><details><summary>報名與退費</summary><div>完成繳費並收到小編確認後才算保留名額。單次活動完成報名後原則上不退費；無法出席可先聯繫小編詢問名額轉讓。</div></details></article>
+        <article class="accordion-group"><h2>常見問題 QA</h2><details open><summary>孩子怕生，可以先在旁邊看看嗎？</summary><div>可以唷！有的孩子很快就投入，有的孩子喜歡先觀察。爸比媽咪可以陪他看看，等他準備好了，再一起試試。</div></details><details><summary>家長一定要陪同嗎？</summary><div>需要。每位孩子僅需一位家長陪同，共同參與並協助安全。</div></details><details><summary>要怎麼報名？</summary><div>請先透過官方 LINE 詢問 2/14 小星星場次，確認名額後再依通知完成報名與繳費。</div></details></article>
+      </section>
+      <section class="signup-section"><h2>一起來玩小星星 ⭐</h2><p class="registration-status detail-status">早上場｜10:30–11:30</p><p>想帶寶貝一起來玩嗎？第一次來的家庭，先填表讓我們認識你們；來過基地的老朋友，直接找官方 LINE 小編登記就好囉！</p><div class="signup-options"><article class="signup-card"><strong>第一次參加｜新生</strong><p>先填寫報名前置表單，小編會再和你聯繫，一起確認參加的安排唷。</p><a class="btn yellow" href="https://forms.gle/wfYADgp4PnDDFuRk8" target="_blank" rel="noopener">填寫報名前置表單</a></article><article class="signup-card"><strong>已參加過｜舊生</strong><p>到官方 LINE 跟小編說「我要登記 2/14 五感早上場」，我們就會協助後續報名囉！</p><a class="btn" href="https://lin.ee/Qdzb1mb" target="_blank" rel="noopener">官方 LINE 登記</a></article></div></section>
+    </main>
+  </div>
+
+  <div class="page" id="march">
+    <main class="wrap">
+      <div class="back"><button class="btn light" data-page="home">← 回五感首頁</button></div>
+      <section class="detail-hero"><span class="eyebrow">五感體驗｜三月場</span><h1>三月五感體驗 🌈</h1><p class="sub"><span class="theme-coming">主題待公布</span></p><p class="sub">三月也一起來玩吧！陪寶貝看看、摸摸、試試看，把這一個早晨留給彼此，一起收集新的小發現。</p><div class="facts"><div class="fact"><span>日期</span><strong>3/14（日）</strong></div><div class="fact"><span>早上場</span><strong>10:30–11:30</strong></div><div class="fact"><span>對象</span><strong>2Y～中班</strong></div><div class="fact"><span>費用</span><strong>$580</strong></div></div><p class="registration-status detail-status">報名狀態｜早上場｜10:30–11:30</p></section>
+      <section class="detail-layout">
+        <article class="card"><h2>三月，和寶貝一起來探索 🌈</h2><p>每次來到五感體驗，都有新的主題可以一起玩。寶貝可以先看看、慢慢靠近，爸比媽咪也可以陪著他，一起發現喜歡的玩法。</p><div class="feature-list"><div class="feature"><strong>👐 跟著孩子的步調</strong><br>想先觀察也沒關係，準備好了，再一起試試看。</div><div class="feature"><strong>💛 留一段親子時光</strong><br>陪孩子一起感受，聽聽他的小發現。</div><div class="feature"><strong>🌈 三月主題待公布</strong><br>新的主題準備好後，會再和大家分享唷！</div></div><div class="shared-info"><h3>二月起，早上額滿後候補達 3 位就加開下午場</h3><p>從二月起，早上場 10:30–11:30 額滿後，候補人數達 3 位即加開下午場 14:30–15:30 😊</p></div></article>
+        <aside class="card side-card"><h2>活動資訊</h2><p>爸比媽咪一起來！每位孩子由一位家長陪同。</p><p>費用包含講師、教材與場地，3 人就能開班。</p><h3>出發前，幫寶貝準備</h3><ul><li>方便活動、可以弄髒的衣物</li><li>一套替換衣物</li><li>毛巾或濕紙巾</li><li>孩子的水壺</li></ul><div class="venue-box"><strong>📍 HappyFace 大基地</strong><p>暖暖街 459 號 1 樓（全家旁邊）</p><a class="btn light" href="https://maps.app.goo.gl/oyYRuQWsybE1D6WGA" target="_blank" rel="noopener">開啟 Google 地圖</a></div></aside>
+      </section>
+      <section class="accordion-wrap">
+        <article class="accordion-group"><h2>參加注意事項</h2><details open><summary>衣物與清潔準備</summary><div>請穿可以弄髒、方便活動的衣物，並準備替換衣物與毛巾。</div></details><details><summary>健康與特殊需求</summary><div>若孩子有過敏、皮膚狀況、感覺較敏感或其他需要留意的情形，請在報名前主動告知。</div></details><details><summary>報名與退費</summary><div>完成繳費並收到小編確認後才算保留名額。單次活動完成報名後原則上不退費；無法出席可先聯繫小編詢問名額轉讓。</div></details></article>
+        <article class="accordion-group"><h2>常見問題 QA</h2><details open><summary>孩子怕生，可以先在旁邊看看嗎？</summary><div>可以唷！有的孩子很快就投入，有的孩子喜歡先觀察。爸比媽咪可以陪他看看，等他準備好了，再一起試試。</div></details><details><summary>家長一定要陪同嗎？</summary><div>需要。每位孩子僅需一位家長陪同，共同參與並協助安全。</div></details><details><summary>要怎麼報名？</summary><div>請先透過官方 LINE 詢問一月場次，確認名額後再依通知完成報名與繳費。</div></details></article>
+      </section>
+      <section class="signup-section"><h2>一起來玩三月五感體驗 🌈</h2><p class="registration-status detail-status">早上場｜10:30–11:30</p><p>想帶寶貝一起來玩嗎？第一次來的家庭，先填表讓我們認識你們；來過基地的老朋友，直接找官方 LINE 小編登記就好囉！</p><div class="signup-options"><article class="signup-card"><strong>第一次參加｜新生</strong><p>先填寫報名前置表單，小編會再和你聯繫，一起確認參加的安排唷。</p><a class="btn yellow" href="https://forms.gle/wfYADgp4PnDDFuRk8" target="_blank" rel="noopener">填寫報名前置表單</a></article><article class="signup-card"><strong>已參加過｜舊生</strong><p>到官方 LINE 跟小編說「我要登記 3/14 五感早上場」，我們就會協助後續報名囉！</p><a class="btn" href="https://lin.ee/Qdzb1mb" target="_blank" rel="noopener">官方 LINE 登記</a></article></div></section>
     </main>
   </div>
 
