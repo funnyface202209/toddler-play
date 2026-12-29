@@ -28,7 +28,7 @@ img { display: block; max-width: 100%; height: auto; }
 :focus-visible { outline: 3px solid #334fa0; outline-offset: 4px; }
 h1, h2, h3, p, dl, dd, figure { margin: 0; }
 main [id] { scroll-margin-top: 8rem; }
-.wrap { width: min(1120px, calc(100% - 3rem)); margin-inline: auto; }
+.wrap { width: min(clamp(1120px,80vw,1560px), calc(100% - 3rem)); margin-inline: auto; }
 header { position: sticky; top: 0; z-index: 2; background: var(--paper); border-bottom: 1px solid var(--line); }
 .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .brand { flex: none; width: 164px; }
@@ -149,18 +149,34 @@ footer { background: #f4e9d0; }
 
 .footer-grid{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:2rem;padding:1rem 0}.footer-grid h3{font-size:1.1rem;margin-bottom:.6rem}.footer-grid a{display:block;margin:.35rem 0 .65rem}.footer-logo{width:220px;border-radius:12px}.footer-bottom{text-align:center;border-top:1px solid #d8c9ac;padding-top:1rem;font-size:.9rem}.footer-grid strong{display:inline-block;margin-top:.4rem}.story-heading{padding:2rem 0 1rem}.story-heading h1{font-size:clamp(2rem,4vw,3.5rem)}@media(max-width:730px){.footer-grid{grid-template-columns:1fr;gap:1.2rem}}</style>
 <style>
-footer.ff-footer{position:relative;margin-top:64px;background:#fff2d5;color:#66513c;padding:30px 0 18px;isolation:isolate;font-size:15px;line-height:1.65} .ff-wave{position:absolute;left:0;top:-31px;width:100%;height:32px;display:block;z-index:-1}.ff-inner{max-width:1160px;margin:auto;padding:0 24px}.ff-grid{display:grid;grid-template-columns:.9fr .85fr 1.5fr;gap:32px;align-items:start}.ff-footer h3{font-size:18px;color:#795a39;margin:0 0 14px;font-weight:800}.ff-brand img{width:200px;max-width:100%;border-radius:0;display:block;background:transparent;box-shadow:none;padding:0}.ff-brand p{margin:12px 0 0;font-weight:700;color:#94704b}.ff-brand small{color:#967b61}.ff-social{display:flex;flex-direction:column;align-items:flex-start;gap:9px}.ff-footer a{text-decoration:none!important;color:inherit}.ff-social a{display:flex;align-items:center;gap:9px;padding:7px 13px;border-radius:30px;font-weight:700;font-size:14px;transition:transform .2s}.ff-social a:hover,.ff-map:hover{transform:translateY(-2px)}.ff-social b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:white;font-size:15px}.ff-fb{background:#e2edf9;color:#365d91!important}.ff-ig{background:#f9e0e5;color:#9a536a!important}.ff-line{background:#e0efd9;color:#467347!important}.ff-places{display:grid;gap:10px}.ff-place{background:#fffaf0;border:1px solid #eeddbb;border-radius:18px;padding:12px 15px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start}.ff-place:nth-child(2){background:#f5f8e9;border-color:#e2e8cc}.ff-house{font-size:24px;line-height:1.4}.ff-place strong{font-size:15px;color:#69533e}.ff-place p{font-size:13px;margin:3px 0 7px;line-height:1.5}.ff-map{display:inline-block;background:#f5e3b8;padding:3px 12px;border-radius:20px;font-size:12px;font-weight:700;transition:transform .2s}.ff-place:nth-child(2) .ff-map{background:#e1eacb}.ff-bottom{border-top:1px dashed #dec9a2;margin-top:24px;padding-top:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#967b61}.ff-footer a:focus-visible{outline:2px solid #9b7040;outline-offset:3px}@media(max-width:800px){.ff-grid{grid-template-columns:1fr 1fr;gap:24px}.ff-locations{grid-column:1/-1}.ff-places{grid-template-columns:1fr 1fr}}@media(max-width:520px){.ff-grid,.ff-places{grid-template-columns:1fr}.ff-inner{padding:0 20px}.ff-locations{grid-column:auto}.ff-social{flex-direction:row;flex-wrap:wrap}.ff-brand img{width:170px}.ff-bottom{flex-direction:column}}
-</style><style>html{overflow-x:clip} [id]{scroll-margin-top:8px}</style></head>
+footer.ff-footer{position:relative;margin-top:64px;background:#fff2d5;color:#66513c;padding:30px 0 18px;isolation:isolate;font-size:15px;line-height:1.65} .ff-wave{position:absolute;left:0;top:-31px;width:100%;height:32px;display:block;z-index:-1}.ff-inner{max-width:clamp(1160px,80vw,1560px);margin:auto;padding:0 24px}.ff-grid{display:grid;grid-template-columns:.9fr .85fr 1.5fr;gap:32px;align-items:start}.ff-footer h3{font-size:18px;color:#795a39;margin:0 0 14px;font-weight:800}.ff-brand img{width:200px;max-width:100%;border-radius:0;display:block;background:transparent;box-shadow:none;padding:0}.ff-brand p{margin:12px 0 0;font-weight:700;color:#94704b}.ff-brand small{color:#967b61}.ff-social{display:flex;flex-direction:column;align-items:flex-start;gap:9px}.ff-footer a{text-decoration:none!important;color:inherit}.ff-social a{display:flex;align-items:center;gap:9px;padding:7px 13px;border-radius:30px;font-weight:700;font-size:14px;transition:transform .2s}.ff-social a:hover,.ff-map:hover{transform:translateY(-2px)}.ff-social b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:white;font-size:15px}.ff-fb{background:#e2edf9;color:#365d91!important}.ff-ig{background:#f9e0e5;color:#9a536a!important}.ff-line{background:#e0efd9;color:#467347!important}.ff-places{display:grid;gap:10px}.ff-place{background:#fffaf0;border:1px solid #eeddbb;border-radius:18px;padding:12px 15px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start}.ff-place:nth-child(2){background:#f5f8e9;border-color:#e2e8cc}.ff-house{font-size:24px;line-height:1.4}.ff-place strong{font-size:15px;color:#69533e}.ff-place p{font-size:13px;margin:3px 0 7px;line-height:1.5}.ff-map{display:inline-block;background:#f5e3b8;padding:3px 12px;border-radius:20px;font-size:12px;font-weight:700;transition:transform .2s}.ff-place:nth-child(2) .ff-map{background:#e1eacb}.ff-bottom{border-top:1px dashed #dec9a2;margin-top:24px;padding-top:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#967b61}.ff-footer a:focus-visible{outline:2px solid #9b7040;outline-offset:3px}@media(max-width:800px){.ff-grid{grid-template-columns:1fr 1fr;gap:24px}.ff-locations{grid-column:1/-1}.ff-places{grid-template-columns:1fr 1fr}}@media(max-width:520px){.ff-grid,.ff-places{grid-template-columns:1fr}.ff-inner{padding:0 20px}.ff-locations{grid-column:auto}.ff-social{flex-direction:row;flex-wrap:wrap}.ff-brand img{width:170px}.ff-bottom{flex-direction:column}}
+</style><style>html{overflow-x:clip} [id]{scroll-margin-top:8px}</style><style>body button.noticeLink{display:block;width:fit-content;max-width:100%;margin:12px 0;padding:10px 17px;border:0;border-radius:25px;background:#ffe39a;color:#583720;font:700 15px/1.55 sans-serif;cursor:pointer;box-shadow:0 2px #ebbb5c}body button.noticeLink:hover{background:#ffda70}.noticeBox{border-radius:20px;padding:20px;background:#fff5da;margin:20px 0;color:#513829}.noticeBox details{background:white;border-radius:14px;margin:9px 0;padding:14px}.noticeBox summary{cursor:pointer;font-weight:bold}.noticeBox p{line-height:1.8}</style><style>@media(min-width:1400px){
+body{font-size:clamp(16px,1vw,20px)}
+main.detail .btn,main.detail .ffjump{font-size:clamp(15px,.94vw,18px)}
+main.detail>p,.ffnotes p{max-width:56em}
+#berry .berrytop{gap:clamp(22px,1.8vw,36px);grid-template-columns:1.33fr 1fr}
+#berry .berrytop img{margin:0;align-self:center}
+#berry .berrytop section{margin:0}
+#berry .berrytop h3{font-size:clamp(18px,1.12vw,22px)}
+#berry .berrytop h2{margin:4px 0 12px}
+#berry .berryinfo dl{grid-template-columns:auto 1fr auto 1fr;gap:16px 24px}
+#berry .berryinfo dd:last-child{grid-column:2/-1}
+#berry .berryinfo dt{white-space:nowrap}
+#berry .berryinfo{padding:30px}
+#berry>small{display:block;margin-top:10px}
+#berry>h1{display:inline-block;vertical-align:middle;margin-right:24px}
+#berry>.ffjump{display:inline-block;vertical-align:middle;margin:0}
+}</style></head>
 <body id="top"><style>html{scroll-padding-top:130px!important}</style><style>body>header:first-of-type{display:none!important}html{scroll-padding-top:76px!important}</style><ff-site-menu></ff-site-menu><script>(()=>{
 const host=document.querySelector('ff-site-menu'),r=host.attachShadow({mode:'open'});
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei'}).format(new Date());
 const groups=[
 ['幼兒活動','toddler-play/','平日系列（籌備中） #weekday','假日體操許願 #gym','正音。不走音 zhuyin/','五感體驗 five-senses/','嘰哩咕嚕說故事 storytime/','參加須知 #participation-notes'],
 ['主題系列','series/','國小課後 #course-primary','國中課後 #course-junior','兒童ＭＶ舞 #course-kids-mv','青少年・成人ＭＶ舞 #course-mv','語感閱讀寫作 #course-reading'],
-['假日愛玩課','holiday/','遛小孩 little-adventures/','揪團大的 group-adventures/','冬日莓好生活學 #berry 2027-02-21','假日行事曆 #calendar','報名須知 #guide','關於我們 #about'],
+['假日愛玩課','holiday/','遛小孩 little-adventures/','揪團大的 group-adventures/','莓好日子 #berry 2027-02-21','假日行事曆 #calendar','報名須知 #guide','關於我們 #about'],
 ['冬令營','2027winter/','新年造物所 #maker 2027-01-22','野地守護隊（額滿） #wild 2027-01-29','挖災！哩甘災？ #disaster 2027-02-03','過夜遛小孩 #trip 2027-01-24'],
-['遛小孩','holiday/little-adventures/','元旦參訪 #new-year 2027-01-01','火鍋小團餅 #hotpot 2027-01-17','過夜遛小孩 #overnight 2027-01-24','冬日莓好生活學 #berry 2027-02-21','密室逃脫 #escape 2027-03-14','參加須知 #guidelines'],
-['揪團大的','holiday/group-adventures/','台中採橘子、拔蘿蔔 #taichung 2027-01-23','冬日莓好生活學 #berry 2027-02-21','小基地大辦桌 #banquet 2027-05-01'],
+['遛小孩','holiday/little-adventures/','元旦參訪 #new-year 2027-01-01','火鍋小團餅 #hotpot 2027-01-17','過夜遛小孩 #overnight 2027-01-24','莓好日子 #berry 2027-02-21','密室逃脫｜喵境夢遊 #escape 2027-03-21','參加須知 #guidelines'],
+['揪團大的','holiday/group-adventures/','台中採橘子、拔蘿蔔 #taichung 2027-01-23','莓好日子 #berry 2027-02-21','小基地大辦桌 #banquet 2027-05-01'],
 ['五感體驗','toddler-play/five-senses/','團團圓圓（額滿） #january 2027-01-10','小星星 #february 2027-02-14','三月五感場次 #march 2027-03-28'],
 ['正音。不走音','toddler-play/zhuyin/','班別課表 #dates','課程內容 #course','活動須知 #faq','我要報名 #join'],
 ['嘰哩咕嚕說故事','toddler-play/storytime/','當期活動 #i-am-a-bunny 2027-01-03','講師介紹 #aria','常見問題 #story-faq','參加須知 #participation-notes']];
@@ -181,7 +197,7 @@ r.innerHTML=`<style>
 :host{display:block;position:sticky;top:0;z-index:99999;background:#fffdf6;color:#49352c;box-shadow:0 3px 14px #532a1317;font:700 16px/1.45 "Noto Sans TC","Microsoft JhengHei",sans-serif}
 *{box-sizing:border-box}button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none}button{background:none;padding:0;border:0}button:focus-visible,a:focus-visible{outline:3px solid #117e73;outline-offset:2px}
 .bar,.trail,.tools,.short,.row,.tabs,.head,.trigger{display:flex;align-items:center}
-.bar{max-width:1160px;margin:auto;gap:22px;padding:9px 20px;position:relative}
+.bar{max-width:clamp(1160px,80vw,1560px);margin:auto;gap:22px;padding:9px 20px;position:relative}
 img{width:112px;height:44px;display:block;object-fit:contain}
 .trail{gap:9px;font-size:14px;flex-wrap:wrap}.trail a{color:#806453}.trail a:hover{text-decoration:underline}
 .trail svg,.trigger svg,.row svg{width:19px;flex:none}.trail span{color:#bc9b79}.trail strong{color:#924227;border-bottom:3px solid #ffcb6b}
@@ -246,7 +262,7 @@ show(false);crumb();
 <nav aria-label="活動導覽"><a href="../">幼兒活動</a><a href="#i-am-a-bunny">當期活動</a><a href="#aria">講師介紹</a><a href="#story-faq">常見 Q&amp;A</a></nav>
 </div>
 </header>
-<main><div class="wrap"><div class="story-heading"><a class="notes-link" href="../">← 返回幼兒活動</a><h1>嘰哩咕嚕說故事</h1><p>在故事裡認識英文，在創作裡發現自然。</p></div><article aria-labelledby="bunny-title" class="card story-card" id="i-am-a-bunny">
+<main><div class="wrap"><div class="story-heading"><a class="notes-link" href="../">← 返回幼兒活動</a><h1>嘰哩咕嚕說故事</h1><button class="noticeLink" type="button" data-dest="#participation-notes">閱讀活動須知 ↓</button><p>在故事裡認識英文，在創作裡發現自然。</p></div><article aria-labelledby="bunny-title" class="card story-card" id="i-am-a-bunny">
 <figure class="card-visual">
 <img alt="嘰哩咕嚕說故事《I Am a Bunny》活動海報，畫著小兔子和森林。" height="1414" loading="lazy" src="../images/i-am-a-bunny-poster.webp" width="2000"/>
 </figure>
@@ -313,5 +329,5 @@ show(false);crumb();
 </details>
 </section></div></main>
 <footer class="ff-footer"><svg class="ff-wave" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff2d5" d="M0 22 Q120 0 240 20 T480 20 T720 20 T960 20 T1200 20 T1440 20 V40 H0Z"/></svg><div class="ff-inner"><div class="ff-grid"><div class="ff-brand"><a href="https://funnyface202209.github.io/toddler-play/"><img src="https://funnyface202209.github.io/toddler-play/images/footer-logo.webp?v=3" alt="FunnyFace 小基地"></a><p>一起學習，一起玩！ <span aria-hidden="true">✦</span></p><small>陪孩子一起探索生活中的小小驚喜。</small></div><div><h3>一起保持聯絡 ♡</h3><div class="ff-social"><a class="ff-fb" href="https://www.facebook.com/funnyface202209"><b aria-hidden="true">f</b> Facebook</a><a class="ff-ig" href="https://www.instagram.com/fffunnyffface/"><b aria-hidden="true">◎</b> Instagram</a><a class="ff-line" href="https://lin.ee/Qdzb1mb"><b aria-hidden="true">•••</b> 官方 LINE</a></div></div><div class="ff-locations"><h3>來基地找我們玩！</h3><div class="ff-places"><div class="ff-place"><span class="ff-house" aria-hidden="true">🏠</span><div><strong>FunnyFace 小基地</strong><p>基隆市暖暖區暖暖街379巷45號1樓</p><a class="ff-map" href="https://maps.app.goo.gl/n8QSmN32pTAWUgpu7">查看地圖 ↗</a></div></div><div class="ff-place"><span class="ff-house" aria-hidden="true">🏡</span><div><strong>HappyFace 大基地</strong><p>基隆市暖暖區暖暖街459號1樓</p><a class="ff-map" href="https://maps.app.goo.gl/7ipNvNP4sPLbgaU4A">查看地圖 ↗</a></div></div></div></div></div><div class="ff-bottom"><span>© 2026 FunnyFace 小基地</span><a href="https://funnyface202209.github.io/toddler-play/">回幼兒活動首頁 ↑</a></div></div></footer>
-</body>
+<script>document.querySelectorAll('.noticeLink').forEach(b=>b.addEventListener('click',()=>{let box=document.querySelector(b.dataset.dest);if(!box)return;box.querySelectorAll('details').forEach(d=>d.open=true);box.tabIndex=-1;box.focus({preventScroll:true});window.scrollTo({top:window.scrollY+box.getBoundingClientRect().top-document.querySelector('ff-site-menu').offsetHeight-14,behavior:'instant'})}))</script></body>
 </html>
